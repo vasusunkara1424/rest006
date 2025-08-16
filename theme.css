@@ -1,0 +1,47 @@
+/* theme.css */
+:root{
+    --brand-primary:#da1e37;
+    --brand-accent:#1259d6;
+    --brand-dark:#f8f8f8;
+  
+    --brand-bg:#ffffff;
+    --surface:#ffffff;
+    --surface-alt:#fff4f5;
+    --border:#e7eaee;
+  
+    --text:#121317;
+    --muted:#6f7480;
+  
+    --chip-bg:#f4f6fa;
+    --chip-border:#e1e5ea;
+  
+    --radius:18px;
+    --gap:clamp(12px,1.6vw,22px);
+    --maxw:1260px;
+    --shadow:0 14px 34px rgba(0,0,0,.08);
+  
+    --header-bg:linear-gradient(180deg,rgba(255,255,255,.96),rgba(255,255,255,.88));
+    --footer-bg:#0d0f12;
+    --footer-text:#e6e9ee;
+    --button-text:#f1f4f9;
+  
+    --stripe-1: color-mix(in oklab, var(--brand-primary) 20%, transparent);
+    --stripe-2: color-mix(in oklab, var(--brand-accent) 20%, transparent);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --brand-bg:#eeeeee;
+      --surface:#12141a;
+      --surface-alt:#171923;
+      --border:rgba(255,255,255,.10);
+      --text:#e6e9f2;
+      --muted:#a1a6b3;
+      --header-bg:linear-gradient(180deg,rgba(16,18,25,.92),rgba(16,18,25,.78));
+      --footer-bg:#07090c;
+      --footer-text:#dbe1ea;
+      --chip-bg:#171a22;
+      --chip-border:rgba(255,255,255,.08);
+    }
+  }
+
+  
